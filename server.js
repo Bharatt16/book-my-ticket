@@ -7,11 +7,11 @@ const PORT = process.env.PORT || 5000;
 const start = async () => {
   await initDB()
   app.listen(PORT, () => {
-    console.log(`Server is running on ${PORT}`);
+    console.log(`Server is running on ${PORT}`); //this is the comment 
   });
 };
 
 start().catch((err)=>{
-    console.log("Failed to start server",err)
+    console.log("Failed to start server",err) // this is the comment \
     process.exit(1);
 })
