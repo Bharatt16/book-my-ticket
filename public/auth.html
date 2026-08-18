@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Auth</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 flex items-center justify-center min-h-screen text-white">
+
+  <div class="bg-slate-800 p-8 rounded-2xl w-96 shadow-xl">
+    
+    <h1 class="text-2xl font-bold text-center mb-6">Welcome to the Auth Page 👋</h1>
+
+    <div class="fixed top-4 right-6 flex items-center gap-4">
+  <span id="username" class="text-white font-semibold"></span>
+  <button onclick="logout()" class="bg-red-500 px-3 py-1 rounded">
+    Logout
+  </button>
+</div>
+
+    <!-- Toggle Buttons -->
+    <div class="flex mb-6">
+      <button id="loginTab" class="w-1/2 py-2 bg-emerald-500 rounded-l-lg">Login</button>
+      <button id="registerTab" class="w-1/2 py-2 bg-slate-700 rounded-r-lg">Register</button>
+    </div>
+
+    <!-- LOGIN FORM -->
+    <form id="loginForm" class="space-y-4">
+      <input type="email" placeholder="Email" class="w-full p-2 rounded bg-slate-700" required />
+      <input type="password" placeholder="Password" class="w-full p-2 rounded bg-slate-700" required />
+      <button class="w-full bg-emerald-500 py-2 rounded">Login</button>
+    </form>
+
+    <!-- REGISTER FORM -->
+    <form id="registerForm" class="space-y-4 hidden">
+      <input type="text" placeholder="Name" class="w-full p-2 rounded bg-slate-700" required />
+      <input type="email" placeholder="Email" class="w-full p-2 rounded bg-slate-700" required />
+      <input type="password" placeholder="Password" class="w-full p-2 rounded bg-slate-700" required />
+      <button class="w-full bg-cyan-500 py-2 rounded">Register</button>
+    </form>
+
+    <!-- MESSAGE -->
+    <p id="message" class="text-center mt-4 text-red-400"></p>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
